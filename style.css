@@ -1,0 +1,78 @@
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #111;
+    color: #fff;
+    overflow: hidden;
+}
+
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+    width: 90%;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.5);
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #ffd700;
+    text-shadow: 2px 2px #000;
+}
+
+.input-group {
+    margin: 15px 0;
+}
+
+input[type="file"], input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.book-btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to top, #6b4226, #a15c3f);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 5px #3c1f0f;
+    transition: all 0.2s ease;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px #3c1f0f;
+}
+
+#answer {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #0f0;
+}
+
+/* 3D Canvas takes full screen */
+#bgCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+

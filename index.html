@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI PDF Q&A</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>AI-Powered PDF Q&A</h1>
+    
+    <div class="input-group">
+        <input type="file" id="pdfFile" accept="application/pdf">
+    </div>
+
+    <div class="input-group">
+        <input type="text" id="question" placeholder="Type your question here">
+    </div>
+
+    <button id="askBtn" class="book-btn">Ask Question</button>
+
+    <div id="answer"></div>
+</div>
+
+<canvas id="bgCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
